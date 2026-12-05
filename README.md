@@ -15,6 +15,8 @@ This matters for M dwarfs in particular because a single rotation period can map
 
 For convenience, the [web tool](https://chronoflow-emberflow.vercel.app/) is also available.
 
+[![The EmberFlow web tool](docs/web_tool.png)](https://chronoflow-emberflow.vercel.app/)
+
 ## Install
 
 This project is managed with uv:
