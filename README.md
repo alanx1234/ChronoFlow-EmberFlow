@@ -1,12 +1,12 @@
 # EmberFlow
 
-Emberflow extends [ChronoFlow](https://github.com/philvanlane/chronoflow)
+EmberFlow extends [ChronoFlow](https://github.com/philvanlane/chronoflow)
 ([Van-Lane et al. 2025](https://arxiv.org/abs/2412.12244)) into a mass-conditioned model calibrated for M dwarfs.
 
 The model uses a conditional normalizing flow that learns the density of
 rotation period given age $\tau$, stellar mass $M_\star$, and mass uncertainty $\sigma_M$:
 
-$$p\left(\log P_{\mathrm{rot}} \mid \log  \tau\, M_\star\, \sigma_M\right)$$
+$$p\left(\log P_{\mathrm{rot}} \mid \log\tau,\, M_\star,\, \sigma_M\right)$$
 
 We can also use Bayesian inference to estimate ages for M dwarfs from a rotation period and a stellar mass (in solar masses). 
 Masses should come from the [Mann et al. (2019)](https://arxiv.org/abs/1811.06938) mass–$M_{K_s}$ relation, so you need a parallax, 2MASS $K_s$, and an extinction estimate from a dust map.

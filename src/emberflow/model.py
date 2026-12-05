@@ -107,7 +107,11 @@ class EmberFlow:
         """
         a vector of posteriors for a table of stars
         """
-        err = table[mass_err_col] if mass_err_col in table else np.zeros(len(table))
+        if mass_err_col in table:
+            err = table[mass_err_col]
+        else:
+            warnings.warn(f"no '{mass_err_col}' column; using mass_err = 0", stacklevel=2)
+            err = np.zeros(len(table))
         lp = self._grid_log_probs(np.asarray(table[prot_col]),
                                   np.asarray(table[mass_col]),
                                   np.asarray(err), loga_grid)
