@@ -26,7 +26,7 @@ class EmberFlow:
     @classmethod
     def load(cls, weights_dir: str | Path = WEIGHTS) -> "EmberFlow":
         """
-        loads released model (trained on 6,584 stars)
+        loads released model (trained on 5,083 stars)
         """
         d = Path(weights_dir)
         card = json.loads((d / "model_card.json").read_text(encoding="utf-8"))
@@ -157,7 +157,7 @@ class EmberFlow:
                     n: int = 1000,
                     ) -> np.ndarray:
         """
-        draw simulated rotation periods (days) from p(P_rot | age, mass).r
+        draw simulated rotation periods (days) from p(P_rot | age, mass)
         """
         cond = np.array([[np.log10(age_gyr * 1000), mass, mass_err]], dtype=float)
         with torch.no_grad():

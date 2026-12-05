@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite both the paper below and Van-Lane et al. (2025), which it extends."
-title: "EmberFlow: Extending ChronoFlow for M-dwarf Gyrochronology"
-version: 0.1.0
+title: "EmberFlow: Extending ChronoFlow for M Dwarf Gyrochronology"
+version: 0.2.0
 type: software
 authors:
   - family-names: Xia
@@ -16,3 +16,15 @@ authors:
     given-names: "Christopher A."
     orcid: "https://orcid.org/0000-0002-9807-5435"
     affiliation: "Department of Astronomy & Astrophysics, University of California San Diego"
+  - family-names: Cloutier
+    given-names: Ryan
+    orcid: "https://orcid.org/0000-0001-5383-9393"
+    affiliation: "Department of Physics & Astronomy, McMaster University"
+  - family-names: Gagné
+    given-names: Jonathan
+    orcid: "https://orcid.org/0000-0002-2592-9612"
+    affiliation: "Planétarium de Montréal, Espace pour la Vie"
+  - family-names: Speagle
+    given-names: "Joshua S."
+    orcid: "https://orcid.org/0000-0003-2573-9832"
+    affiliation: "David A. Dunlap Department of Astronomy & Astrophysics, University of Toronto"

@@ -9,6 +9,7 @@ rotation period given age $\tau$, stellar mass $M_\star$, and mass uncertainty $
 $$p\left(\log P_{\mathrm{rot}} \mid \log  \tau\, M_\star\, \sigma_M\right)$$
 
 We can also use Bayesian inference to estimate ages for M dwarfs from a rotation period and a stellar mass (in solar masses). 
+Masses should come from the [Mann et al. (2019)](https://arxiv.org/abs/1811.06938) mass–$M_{K_s}$ relation, so you need a parallax, 2MASS $K_s$, and an extinction estimate from a dust map.
 EmberFlow returns a full age posterior per star, learned at the population level, instead of a single point estimate.
 This matters for M dwarfs in particular because a single rotation period can map to multiple ages.
 
@@ -42,7 +43,7 @@ We include tutorial notebooks for reference on how to use EmberFlow.
 
 ## Data
 
-`data/training_stars.csv`  includes 6,584 unique M dwarfs with
+`data/training_stars.csv`  includes 5,083 unique M dwarfs with
 measured rotation periods and age estimates. 
 
 **Identifiers and position**
@@ -51,7 +52,7 @@ measured rotation periods and age estimates.
 |---|---|
 | `source_paper` | Literature source of the rotation period and age (see `sources.csv`) |
 | `star_name` | Star name or `Gaia DR3 <id>` for stars inherited from the ChronoFlow catalog |
-| `cluster_name` | — | Cluster or association for coeval stars |
+| `cluster_name` | Cluster or association for coeval stars |
 | `source_id` | Gaia DR3 source ID |
 | `twomass_id` | 2MASS identifier |
 | `ra`, `dec` | Right ascension and declination |

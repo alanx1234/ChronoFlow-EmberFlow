@@ -13,26 +13,27 @@
   ],
   "transforms": 3,
   "batch_size": 32,
-  "total_steps": 8000,
-  "epochs": 39,
+  "total_steps": 10000,
+  "epochs": 62,
   "n_samples": 10,
+  "loss_agg": "logsumexp",
   "lr": 0.001,
   "seed": 42,
-  "n_train": 6558,
-  "final_train_loss": 0.27258179048999076,
+  "n_train": 5083,
+  "final_train_loss": 0.20560590770540746,
   "distances": "Bailer-Jones et al. (2021) geometric",
   "training_range": {
     "mass_msun": [
-      0.0979526760070402,
-      0.6735293821917114
+      0.0927572286630818,
+      0.6736560128446043
     ],
     "prot_days": [
-      0.0824,
-      174.4
+      0.02881,
+      200.0
     ],
     "age_gyr": [
-      0.0015,
-      11.5
+      0.0008,
+      11.500000000000004
     ]
   }
 }
